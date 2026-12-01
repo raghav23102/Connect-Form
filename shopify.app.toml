@@ -52,3 +52,9 @@ dev_store_url = ""
 
 [pos]
 embedded = false
+
+[network_access]
+allowed_sources = [
+  "https://fonts.googleapis.com",
+  "https://fonts.gstatic.com"
+]
